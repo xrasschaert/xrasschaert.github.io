@@ -272,15 +272,15 @@ export const CERTIFICATIONS = [
 ];
 
 export const COMMANDS = [
-  { label: 'Launch STRATA // LONDON Live 3D Demo', tag: 'LIVE DEMO', action: 'url', target: 'https://vjeetje.github.io/strata-london/?demo=1' },
-  { label: 'Launch STRATA // LONDON 45s Guided Tour', tag: 'LIVE DEMO', action: 'url', target: 'https://vjeetje.github.io/strata-london/?demo=1&tour=1' },
-  { label: 'Play Savage DRX in Browser', tag: 'LIVE DEMO', action: 'url', target: 'https://vjeetje.github.io/savage-drx/' },
-  { label: 'Inspect Runaway Robot Solver on GitHub', tag: 'PROJECT 03', action: 'url', target: 'https://github.com/vjeetje/RunawayRobot' },
+  { label: 'Launch STRATA // LONDON Live 3D Demo', tag: 'LIVE DEMO', action: 'url', target: 'https://xrasschaert.github.io/strata-london/?demo=1' },
+  { label: 'Launch STRATA // LONDON 45s Guided Tour', tag: 'LIVE DEMO', action: 'url', target: 'https://xrasschaert.github.io/strata-london/?demo=1&tour=1' },
+  { label: 'Play Savage DRX in Browser', tag: 'LIVE DEMO', action: 'url', target: 'https://xrasschaert.github.io/savage-drx/' },
+  { label: 'Inspect Runaway Robot Solver on GitHub', tag: 'PROJECT 03', action: 'url', target: 'https://github.com/xrasschaert/RunawayRobot' },
   { label: 'Jump to Featured Projects', tag: 'SECTION', action: 'scroll', target: '#projects' },
   { label: 'Jump to Engineering Experience', tag: 'SECTION', action: 'scroll', target: '#experience' },
   { label: 'Jump to Education & Certifications', tag: 'SECTION', action: 'scroll', target: '#education' },
   { label: 'Jump to Skills & Stack', tag: 'SECTION', action: 'scroll', target: '#skills' },
-  { label: 'Open GitHub Profile (@vjeetje)', tag: 'EXTERNAL', action: 'url', target: 'https://github.com/vjeetje' },
+  { label: 'Open GitHub Profile (@xrasschaert)', tag: 'EXTERNAL', action: 'url', target: 'https://github.com/xrasschaert' },
   { label: 'Open LinkedIn Profile', tag: 'EXTERNAL', action: 'url', target: 'https://www.linkedin.com/in/xrasschaert/' },
   { label: 'Read Java 22 Constructor Article', tag: 'WRITING', action: 'url', target: 'https://www.linkedin.com/pulse/java-22-constructor-makeover-you-need-know-xavier-rasschaert-disje/' },
 ];
